@@ -1,6 +1,12 @@
-langchain 
-langchain-ollama
-langchain-chroma
+langchain>=1.0,<2
+langchain-ollama>=1.0,<2
+langchain-chroma>=1.0,<2
+langchain-text-splitters>=1.0,<2
+langgraph>=1.0,<2
 pypdf
-langchain-text-splitters
 streamlit
+ddgs
+mcp>=1.20,<2
+pandas
+matplotlib
+pytest
